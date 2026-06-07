@@ -42,4 +42,4 @@ The model predicts:
 4. Run all cells
 
 ## 👤 Author
-**Himanshu Mourya**
+**Rahul kumar**
